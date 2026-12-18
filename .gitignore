@@ -237,3 +237,6 @@ data/batches/
 
 # IDE settings
 .vscode/
+# Temporary execution outputs
+output.txt
+reconciliation_output.txt
